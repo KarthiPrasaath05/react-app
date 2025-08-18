@@ -39,9 +39,23 @@
 
 /* About Container */
 
+/* src/pages/Pages.css */
+/* Apply padding to all pages to prevent content from collapsing under the navbar. */
+.page-container {
+  padding-top: 80px;
+}
+
+@media (max-width: 768px) {
+  .page-container {
+    padding-top: 120px;
+  }
+}
+
+/* About Container */
 .about-container {
   max-width: 1200px;
   margin: auto;
+  position: relative; 
 }
 
 .about-header {
@@ -107,8 +121,17 @@
   border-radius: 10px;
   position: relative;
   box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+  transition: box-shadow 0.3s ease, border-color 0.3s ease; /* Ensure a smooth transition */
 }
 
+/* Updated hover effect */
+.glowing-box:hover {
+  border-color: #0d6efd;
+  box-shadow: 0 0 18px rgba(13, 110, 253, 0.45);
+  /* The transform was removed to prevent the stacking context issue. */
+}
+
+/* This is the glowing border animation, which remains the same */
 .glowing-box::before {
   content: "";
   position: absolute;

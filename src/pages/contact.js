@@ -59,9 +59,9 @@ export default function Contact() {
           <p className="typing">AI + Java backend. Fast. Secure. Scalable.</p>
 
           <div className="contact-lines">
-            <p><i className="bi bi-envelope-fill"></i> karthi@example.com</p>
+            <p><i className="bi bi-envelope-fill"></i> karthiprasaath@gmail.com</p>
             <p className="ring">
-              <i className="bi bi-telephone-outbound-fill"></i> +91 98765 43210
+              <i className="bi bi-telephone-outbound-fill"></i> +91 7708551260
             </p>
             <p><i className="bi bi-geo-alt-fill"></i> Chennai, India</p>
           </div>

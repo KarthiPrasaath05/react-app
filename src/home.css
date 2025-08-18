@@ -1,3 +1,15 @@
+/* Apply to all pages */
+.page-container, .about-container, .project-grid, .contact-hero {
+  padding-top: 80px; /* adjust to match navbar height */
+}
+
+@media (max-width: 768px) {
+  .page-container, .about-container, .project-grid, .contact-hero {
+    padding-top: 120px; /* more space for mobile menu */
+  }
+}
+
+
 .home-container {
   min-height: 100vh;
   display: flex;
@@ -9,6 +21,15 @@
   animation: gradientFlow 8s ease infinite;
   color: white;
   flex-wrap: wrap; /* allow wrapping for smaller screens */
+
+  /* Added padding to fix the issue */
+  padding-top: 80px;
+}
+
+@media (max-width: 768px) {
+  .home-container {
+    padding-top: 120px;
+  }
 }
 
 .intro h1 span {
