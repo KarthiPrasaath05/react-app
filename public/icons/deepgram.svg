@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <!-- sound/audio wave bars -->
+  <rect fill="#ffffff" x="3" y="13" width="3" height="6" rx="1.5"/>
+  <rect fill="#ffffff" x="8" y="9" width="3" height="14" rx="1.5"/>
+  <rect fill="#ffffff" x="13" y="5" width="3" height="22" rx="1.5"/>
+  <rect fill="#ffffff" x="18" y="9" width="3" height="14" rx="1.5"/>
+  <rect fill="#ffffff" x="23" y="13" width="3" height="6" rx="1.5"/>
+  <rect fill="#ffffff" x="28" y="15" width="3" height="2" rx="1"/>
+</svg>

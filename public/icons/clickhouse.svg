@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <!-- column chart bars -->
+  <rect fill="#ffffff" x="4" y="8" width="5" height="18" rx="1"/>
+  <rect fill="#ffffff" x="12" y="14" width="5" height="12" rx="1"/>
+  <rect fill="#ffffff" x="20" y="4" width="5" height="22" rx="1"/>
+  <!-- base line -->
+  <rect fill="#ffffff" x="3" y="27" width="26" height="2" rx="1"/>
+</svg>

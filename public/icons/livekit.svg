@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <!-- broadcast bars -->
+  <rect fill="#ffffff" x="6" y="20" width="4" height="6" rx="1"/>
+  <rect fill="#ffffff" x="14" y="14" width="4" height="12" rx="1"/>
+  <rect fill="#ffffff" x="22" y="8" width="4" height="18" rx="1"/>
+  <!-- signal dot -->
+  <circle fill="#ffffff" cx="8" cy="17" r="1.5"/>
+</svg>
