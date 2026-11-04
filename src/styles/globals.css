@@ -32,7 +32,7 @@
   }
 
   body {
-    @apply bg-base text-ink font-sans antialiased;
+    @apply bg-canvas text-ink font-sans antialiased;
     background-image:
       radial-gradient(ellipse 80% 60% at 50% -10%, rgba(124, 92, 255, 0.18), transparent 60%),
       radial-gradient(ellipse 60% 50% at 100% 100%, rgba(34, 211, 238, 0.12), transparent 60%);

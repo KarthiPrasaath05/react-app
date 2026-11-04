@@ -4,7 +4,7 @@ export default {
   theme: {
     extend: {
       colors: {
-        base: {
+        canvas: {
           DEFAULT: '#05060A',
           50: '#0B0F1A',
           100: '#0E1322',

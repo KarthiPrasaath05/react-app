@@ -22,8 +22,7 @@ export default function About() {
         <div className="mt-6 sm:mt-8 grid lg:grid-cols-[auto_1fr] gap-6 lg:gap-10 items-start">
           <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
-            whileInView={{ opacity: 1, scale: 1 }}
-            viewport={{ once: true }}
+            animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.7 }}
             className="relative mx-auto lg:mx-0"
           >
@@ -113,8 +112,8 @@ export default function About() {
                   <img
                     src={s.icon}
                     alt={s.name}
-                    className={`h-full w-full object-contain opacity-75 group-hover:opacity-100 transition-opacity ${
-                      s.lobe ? '' : 'brightness-0 invert'
+                    className={`h-full w-full object-contain opacity-90 group-hover:opacity-100 transition-opacity ${
+                      s.mono ? 'brightness-0 invert' : ''
                     }`}
                     loading="lazy"
                   />

@@ -63,7 +63,7 @@ export default function Home() {
           >
             <div className="flex items-center gap-2">
               <Sparkles size={14} className="text-brand-cyan" />
-              <span>AI | Java | Voice AI | Trading</span>
+              <span>Java | React | AI | Trading</span>
             </div>
             <div className="hidden sm:flex items-center gap-2">
               <span className="text-brand-violet">o</span> {profile.location}

@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
-  <!-- vector database cluster -->
-  <path fill="#ffffff" d="M16 4l10 6v12L16 28 6 22V10L16 4zm0 3.46L9 11.27v9.46L16 24.54l7-3.81V11.27L16 7.46z"/>
-  <path fill="#ffffff" d="M16 11l5 3v6l-5 3-5-3v-6l5-3zm0 2.31L13 15v4l3 1.69L19 19v-4l-3-1.69z"/>
-</svg>
+<svg fill="#DC244C" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Qdrant</title><path d="m12 16.5 3.897-2.25v-4.5L12 7.5 8.103 9.75v4.5zM1.607 18 12 24l3.897-2.25v-4.5L12 19.5l-6.495-3.75v-7.5L12 4.5l6.495 3.75v15L22.393 21V6L12 0 1.607 6Z"/></svg>

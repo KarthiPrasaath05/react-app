@@ -2,11 +2,11 @@ import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 
 const lines = [
-  { cmd: 'whoami', out: 'karthi — senior dev · AI & GenAI engineer' },
-  { cmd: 'stack --list', out: 'java21 · spring · python · fastapi · graphql · grpc' },
-  { cmd: 'ai --providers', out: 'openai · gemini · claude · mistral · livekit · mcp' },
-  { cmd: 'cat stats.txt', out: '5 yrs · 35+ projects · trading · voice AI · fintech' },
-  { cmd: 'deploy --env=prod', out: '✓ build · ✓ tests · ✓ ship 🚀' },
+  { cmd: 'whoami', out: 'karthi — senior software engineer · full stack & AI' },
+  { cmd: 'stack --list', out: 'java21 · spring · python · fastapi · react · rust · grpc' },
+  { cmd: 'ai --providers', out: 'openai · claude · gemini · grok · google adk · crewai · mcp' },
+  { cmd: 'cat stats.txt', out: '5 yrs · 50+ projects · trading · voice AI · fintech' },
+  { cmd: 'deploy --env=prod', out: '✓ jenkins · ✓ argo cd · ✓ kubernetes 🚀' },
 ];
 
 export default function Terminal() {

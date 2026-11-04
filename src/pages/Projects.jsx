@@ -4,11 +4,14 @@ import { Lock, TrendingUp } from 'lucide-react';
 import SectionHeading from '../components/SectionHeading';
 import { projectCategories, projects } from '../data/projects';
 
+const inCategory = (project, category) =>
+  project.category === category || project.alsoIn?.includes(category);
+
 export default function Projects() {
   const [filter, setFilter] = useState('All');
 
   const filtered = useMemo(
-    () => (filter === 'All' ? projects : projects.filter((project) => project.category === filter)),
+    () => (filter === 'All' ? projects : projects.filter((project) => inCategory(project, filter))),
     [filter]
   );
 
@@ -25,7 +28,7 @@ export default function Projects() {
             const count =
               category === 'All'
                 ? projects.length
-                : projects.filter((p) => p.category === category).length;
+                : projects.filter((p) => inCategory(p, category)).length;
             return (
               <button
                 key={category}
@@ -50,7 +53,7 @@ export default function Projects() {
         >
           <span className="text-gradient font-display text-lg sm:text-xl font-bold">{filtered.length}</span>
           <span>
-            {filter === 'All' ? 'projects across 5 years' : `${filter} projects`} — showing{' '}
+            {filter === 'All' ? 'major projects, from 50+ across 5 years' : `${filter} projects`} — showing{' '}
             {filtered.length} of {projects.length} total
           </span>
         </motion.div>

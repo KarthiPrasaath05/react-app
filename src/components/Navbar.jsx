@@ -48,7 +48,7 @@ export default function Navbar() {
             <span className="relative flex h-7 w-7 sm:h-8 sm:w-8 items-center justify-center rounded-lg bg-grad-brand font-display font-bold text-white text-xs sm:text-sm shadow-glow">
               KP
             </span>
-            <span className="hidden sm:block font-display font-semibold tracking-tight text-sm md:text-base">
+            <span className="hidden sm:block font-display font-semibold tracking-tight text-sm md:text-base text-white">
               {profile.name}
             </span>
           </Link>

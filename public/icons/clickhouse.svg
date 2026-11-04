@@ -1,8 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
-  <!-- column chart bars -->
-  <rect fill="#ffffff" x="4" y="8" width="5" height="18" rx="1"/>
-  <rect fill="#ffffff" x="12" y="14" width="5" height="12" rx="1"/>
-  <rect fill="#ffffff" x="20" y="4" width="5" height="22" rx="1"/>
-  <!-- base line -->
-  <rect fill="#ffffff" x="3" y="27" width="26" height="2" rx="1"/>
-</svg>
+<svg fill="#FFCC01" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>ClickHouse</title><path d="M21.333 10H24v4h-2.667ZM16 1.335h2.667v21.33H16Zm-5.333 0h2.666v21.33h-2.666ZM0 22.665V1.335h2.667v21.33zm5.333-21.33H8v21.33H5.333Z"/></svg>
